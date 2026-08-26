@@ -46,7 +46,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             Sree Buddha College of Engg
           </p>
           <div className="w-14 h-14 bg-[#FFD600] mx-auto my-2 border-2 border-black flex items-center justify-center font-black text-black text-xl font-mono-code neo-shadow-sm">
-            01
+            02
           </div>
           <span className="text-[11px] font-mono-code font-bold bg-black text-[#FFD600] px-2 py-0.5 rounded-xs border border-black inline-block">
             TinkerHub SBCE Chapter
@@ -112,7 +112,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <p className="flex items-center justify-center flex-wrap gap-1.5 sm:gap-2">
               <span className="uppercase">EXPLORING AN SBCE CAMPUS COMMUNITY OF</span>
               <span className="font-mono-code font-black text-base sm:text-xl text-black bg-[#FFD600] px-2 py-0.5 border-2 border-black rounded-xs inline-block">
-                {totalCount * 150}+
+                {totalCount * 50}+
               </span>
               <span className="bg-black text-[#FFD600] text-[11px] sm:text-xs uppercase px-2 py-0.5 sm:py-1 border-2 border-black font-mono-code font-black inline-block">
                 SBCE CAMPUS MAKERS
