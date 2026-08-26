@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-pixel {
+    font-family: 'Pixelify Sans', monospace, sans-serif;
+  }
+  .font-serif-display {
+    font-family: 'Instrument Serif', Georgia, serif;
+  }
+  .font-syne {
+    font-family: 'Syne', sans-serif;
+  }
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .font-body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Custom Grid paper background */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+}
+
+.bg-dot-pattern {
+  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.15) 1.5px, transparent 0);
+}
+
+/* Gingham checkered picnic pattern */
+.bg-gingham {
+  background-color: #ffffff;
+  background-image: 
+    linear-gradient(90deg, rgba(255, 214, 0, 0.35) 50%, transparent 50%),
+    linear-gradient(rgba(255, 214, 0, 0.35) 50%, transparent 50%);
+  background-size: 36px 36px;
+}
+
+/* Slanted marquee tape animation with GPU acceleration */
+@keyframes marquee-left {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation: marquee-left 24s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation: marquee-right 24s linear infinite;
+}
+
+/* Neo-brutalist paper card shadows */
+.neo-shadow {
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.neo-shadow-lg {
+  box-shadow: 7px 7px 0px #000000;
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.neo-shadow-yellow {
+  box-shadow: 5px 5px 0px #FFD600;
+}
+
+.neo-shadow-yellow-sm {
+  box-shadow: 3px 3px 0px #FFD600;
+}
+
+.neo-shadow-pink {
+  box-shadow: 5px 5px 0px #ff70a6;
+}
+
+.neo-shadow-lime {
+  box-shadow: 5px 5px 0px #FFD600;
+}
+
+/* Artistic Flair Custom Borders */
+.border-artistic-yellow {
+  border-color: #FFD600;
+}
+
+.border-offset-yellow {
+  border-right-width: 4px;
+  border-bottom-width: 4px;
+  border-right-color: #FFD600;
+  border-bottom-color: #FFD600;
+}
+
+/* Pushpin metal realistic head with gold tint */
+.pushpin {
+  width: 14px;
+  height: 14px;
+  background: radial-gradient(circle at 35% 35%, #FFF066 10%, #FFD600 50%, #998000 100%);
+  border-radius: 50%;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  position: relative;
+  border: 1px solid #000000;
+}
+
+.pushpin::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 5px;
+  height: 5px;
+  background: #FFFFFF;
+  border-radius: 50%;
+}
+
+/* Custom code scrollbar with Artistic Flair yellow accents */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #18181b;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border: 1px solid #FFD600;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD600;
+}
+
+
